@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui;
+  background: #f0f2f5;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: #002b5c;
+  color: white;
+  padding: 20px 40px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-button {
+  background: white;
+  color: #002b5c;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: 0.25s;
+}
+
+.header-button:hover {
+  background: transparent;
+  color: white;
+  border-color: white;
+}
+
+/* MAIN */
+main {
+  padding: 30px 40px;
+}
+
+/* KPIs */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+  gap: 22px;
+  margin-bottom: 32px;
+}
+
+.kpi-card {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.kpi-info h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #004c97;
+  text-transform: uppercase;
+}
+
+.kpi-info p {
+  margin: 6px 0;
+  font-size: 1.9rem;
+  font-weight: 700;
+}
+
+.kpi-sub {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.kpi-icon {
+  font-size: 2.2rem;
+  opacity: 0.3;
+}
+
+/* TARJETAS de gráficos */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.card-wide {
+  grid-column: span 2;
+}
+
+.card h2 {
+  margin: 0 0 6px;
+  color: #003366;
+  font-size: 1.18rem;
+}
+
+.card-subtitle {
+  margin: 0 0 12px;
+  font-size: 0.82rem;
+  color: #777;
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 300px;
+}
+
+canvas {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* FOOTER */
+footer {
+  padding: 16px 40px;
+  margin-top: 40px;
+  border-top: 1px solid #ddd;
+  background: white;
+  color: #555;
+  font-size: 0.85rem;
+}

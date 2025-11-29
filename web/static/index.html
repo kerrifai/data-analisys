@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cortizo BI – Panel de Ventas</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <div>
+        <h1>Cortizo BI – Panel de Ventas</h1>
+        <p>Datos generados automáticamente por el pipeline ETL (Docker + PostgreSQL).</p>
+      </div>
+      <a class="header-button" href="#">
+        Demo portfolio
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- KPIs -->
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-info">
+          <h3>Ventas totales</h3>
+          <p id="kpiTotalSales">-</p>
+          <span class="kpi-sub">Año completo</span>
+        </div>
+        <div class="kpi-icon">
+          💰
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-info">
+          <h3>Crecimiento anual</h3>
+          <p id="kpiGrowth">-</p>
+          <span class="kpi-sub">vs. año anterior</span>
+        </div>
+        <div class="kpi-icon">
+          📈
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-info">
+          <h3>Nº de clientes</h3>
+          <p id="kpiClients">-</p>
+          <span class="kpi-sub">Activos en el periodo</span>
+        </div>
+        <div class="kpi-icon">
+          👥
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-info">
+          <h3>Ticket medio</h3>
+          <p id="kpiAvg">-</p>
+          <span class="kpi-sub">Ventas / clientes</span>
+        </div>
+        <div class="kpi-icon">
+          🧾
+        </div>
+      </div>
+    </section>
+
+    <!-- Gráficos -->
+    <section class="grid">
+      <div class="card card-wide">
+        <h2>Ventas mensuales y crecimiento %</h2>
+        <p class="card-subtitle">
+          Evolución de las ventas mes a mes y variación porcentual respecto al mes anterior.
+        </p>
+        <div class="chart-wrapper">
+          <canvas id="chartMonthly"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Ventas por categoría de producto</h2>
+        <p class="card-subtitle">
+          Distribución de las ventas por tipo de producto.
+        </p>
+        <div class="chart-wrapper">
+          <canvas id="chartCategory"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Ventas por segmento de cliente</h2>
+        <p class="card-subtitle">
+          Ingresos y número de clientes por segmento comercial.
+        </p>
+        <div class="chart-wrapper">
+          <canvas id="chartSegment"></canvas>
+        </div>
+      </div>
+
+      <div class="card card-wide">
+        <h2>Top clientes por ventas</h2>
+        <p class="card-subtitle">
+          Principales clientes ordenados por volumen de ventas.
+        </p>
+        <div class="chart-wrapper">
+          <canvas id="chartTopCustomers"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Proyecto ETL + BI para portfolio (Cortizo).</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+CustomerCode,CustomerName,Country,City,Segment,Active
+CUST001,Tecnometal SAS,Spain,Oviedo,OEM,1
+CUST002,Mecánica SAS,Spain,Pamplona,OEM,1
+CUST003,Ferros SL,Spain,Bilbao,Distribuidor,1
+CUST004,Soluciones Técnicas GmbH,Spain,Granada,Distribuidor,1
+CUST005,Mecánica GmbH,Spain,Barcelona,Distribuidor,1
+CUST006,EuroPiezas SA,Spain,Murcia,OEM,1
+CUST007,Ferros SAS,Germany,Milan,OEM,1
+CUST008,Ferros SL,Spain,Alicante,Minorista,1
+CUST009,Perfiles y Paneles SA,France,Turin,Minorista,1
+CUST010,Construcciones GmbH,Portugal,Milan,Minorista,1
+CUST011,Suministros GmbH,Spain,Murcia,Minorista,1
+CUST012,Repuestos GmbH,Spain,Alicante,Minorista,1
+CUST013,Perfilería SRL,Spain,Toledo,Minorista,1
+CUST014,Industrial Steelworks GmbH,Italy,Milan,OEM,1
+CUST015,Mecánica SL,Italy,Paris,Distribuidor,1
+CUST016,Perfiles y Paneles GmbH,Italy,Lyon,OEM,1
+CUST017,Componentes SRL,Italy,Paris,Minorista,1
+CUST018,Construcciones GmbH,France,Porto,Minorista,1
+CUST019,Perfilería GmbH,Spain,Pamplona,Constructor,1
+CUST020,Repuestos SRL,Spain,Bilbao,OEM,1
+CUST021,Construcciones SA,Portugal,Porto,Distribuidor,1
+CUST022,EuroPiezas GmbH,Germany,Porto,OEM,1
+CUST023,Soluciones Técnicas SL,Spain,Zaragoza,OEM,1
+CUST024,Perfilería SAS,France,Turin,Constructor,1
+CUST025,Suministros SL,Italy,Turin,Distribuidor,1
+CUST026,Ferros SA,Spain,Barcelona,Constructor,1
+CUST027,EuroPiezas SA,Italy,Turin,Industrial,1
+CUST028,Ferros SA,Spain,Sevilla,Minorista,1
+CUST029,Tecnometal SA,Spain,Valladolid,Industrial,1
+CUST030,Perfiles y Paneles SA,Italy,Munich,Distribuidor,1
+CUST031,Industrial Steelworks SAS,France,Paris,Constructor,1
+CUST032,TecnoMecánica SL,Germany,Lyon,Industrial,1
+CUST033,Ferros GmbH,Spain,Cádiz,OEM,1
+CUST034,Aluminios SRL,Spain,Logroño,Industrial,1
+CUST035,Tecnometal SL,Spain,Badajoz,Minorista,1
+CUST036,Perfilería SRL,Spain,Granada,Minorista,1
+CUST037,Perfilería SL,Germany,Paris,OEM,1
+CUST038,Construcciones SA,Spain,Murcia,Distribuidor,1
+CUST039,Acero y Más SL,Italy,Turin,Distribuidor,1
+CUST040,MetalWorks SL,Spain,Cádiz,Industrial,1
+CUST041,Aluminios GmbH,Spain,Valladolid,Constructor,1
+CUST042,Estructuras GmbH,Spain,Santander,Industrial,1
+CUST043,Suministros SA,Portugal,Lyon,OEM,1
+CUST044,Distribuciones SAS,Spain,Zaragoza,Industrial,1
+CUST045,Metalúrgica SAS,Spain,Salamanca,Distribuidor,1
+CUST046,Industrial Steelworks SAS,Spain,Logroño,Constructor,1
+CUST047,TecnoMecánica SRL,Spain,Pamplona,OEM,1
+CUST048,TecnoMecánica SA,Spain,Vigo,Constructor,1
+CUST049,EuroPiezas GmbH,France,Lyon,OEM,1
+CUST050,MetalWorks SL,Spain,Valladolid,OEM,1
+CUST051,Distribuciones SAS,Spain,Santander,Constructor,1
+CUST052,Global Parts SAS,Spain,Vigo,OEM,1
+CUST053,Perfilería SL,Spain,Málaga,Industrial,1
+CUST054,Global Parts SAS,France,Lyon,Distribuidor,1
+CUST055,Repuestos SL,Spain,Vigo,Constructor,1
+CUST056,Acero y Más SAS,Spain,Pamplona,Distribuidor,1
+CUST057,Repuestos SA,Spain,Valencia,Constructor,1
+CUST058,Distribuciones SA,Spain,Oviedo,OEM,1
+CUST059,Industrial Steelworks SRL,Portugal,Turin,Distribuidor,1
+CUST060,EuroPiezas SA,Germany,Paris,Constructor,1
+CUST061,Estructuras SL,France,Lyon,OEM,1
+CUST062,Ferros SA,Portugal,Porto,OEM,1
+CUST063,Aluminios SAS,Spain,Valladolid,Industrial,1
+CUST064,Repuestos SL,Spain,Barcelona,OEM,1
+CUST065,MetalWorks SRL,Spain,Madrid,Industrial,1
+CUST066,Perfiles y Paneles GmbH,Spain,Cádiz,Minorista,1
+CUST067,MetalWorks SL,Spain,Badajoz,Constructor,1
+CUST068,Ferros SL,Spain,Logroño,Industrial,1
+CUST069,Componentes GmbH,France,Stuttgart,Constructor,1
+CUST070,Global Parts GmbH,Germany,Lisboa,Constructor,1
+CUST071,Ferros SL,Spain,Alicante,Constructor,1
+CUST072,Suministros SRL,Spain,Cádiz,Industrial,1
+CUST073,MetalWorks SRL,Spain,Cádiz,Constructor,1
+CUST074,Aluminios GmbH,Spain,Salamanca,Constructor,1
+CUST075,Distribuciones GmbH,Spain,Murcia,Minorista,1
+CUST076,Componentes SA,Italy,Porto,Distribuidor,1
+CUST077,Global Parts SAS,Portugal,Munich,Distribuidor,1
+CUST078,Construcciones SRL,Spain,Bilbao,Constructor,1
+CUST079,Industrial Steelworks SA,Spain,Granada,Distribuidor,1
+CUST080,TecnoMecánica SRL,Germany,Lyon,Minorista,1
+CUST081,Tecnometal GmbH,Spain,Valencia,Distribuidor,1
+CUST082,Tecnometal SL,Spain,Cádiz,Distribuidor,1
+CUST083,Global Parts SL,Germany,Turin,Constructor,1
+CUST084,EuroPiezas GmbH,Spain,Sevilla,Industrial,1
+CUST085,Global Parts SRL,Spain,Murcia,Distribuidor,1
+CUST086,Repuestos SL,Portugal,Stuttgart,Industrial,1
+CUST087,Metalúrgica SAS,Spain,Oviedo,Minorista,1
+CUST088,MetalWorks SRL,Spain,Santander,Distribuidor,1
+CUST089,TecnoMecánica GmbH,Spain,Cádiz,Distribuidor,1
+CUST090,MetalWorks SAS,Spain,Badajoz,Distribuidor,1
+CUST091,Perfilería SRL,France,Stuttgart,Industrial,1
+CUST092,Tecnometal SL,Spain,Santander,Minorista,1
+CUST093,MetalWorks GmbH,Spain,Valladolid,Constructor,1
+CUST094,Ferros GmbH,Germany,Lisboa,Distribuidor,1
+CUST095,Suministros SRL,Spain,Sevilla,OEM,1
+CUST096,Perfilería SL,Italy,Milan,Industrial,1
+CUST097,Componentes SRL,Spain,Barcelona,OEM,1
+CUST098,Metalúrgica SRL,Spain,Murcia,Minorista,1
+CUST099,Soluciones Técnicas SA,Spain,Zaragoza,OEM,1
+CUST100,Global Parts GmbH,Spain,Barcelona,Minorista,1
+CUST101,Tecnometal SRL,Spain,Valladolid,Minorista,1
+CUST102,Componentes SAS,France,Stuttgart,Minorista,1
+CUST103,Construcciones SRL,Spain,Barcelona,Minorista,1
+CUST104,Suministros SL,Portugal,Munich,Distribuidor,1
+CUST105,Acero y Más GmbH,Spain,Santander,Minorista,1
+CUST106,Tecnometal SRL,Portugal,Milan,Distribuidor,1
+CUST107,Construcciones SL,Spain,Logroño,Constructor,1
+CUST108,Suministros SA,Italy,Stuttgart,Minorista,1
+CUST109,Estructuras SAS,France,Milan,Constructor,1
+CUST110,Industrial Steelworks SA,Italy,Turin,Constructor,1
+CUST111,Industrial Steelworks GmbH,Spain,Bilbao,Constructor,1
+CUST112,Metalúrgica GmbH,Spain,Bilbao,Distribuidor,1
+CUST113,Distribuciones SL,Germany,Paris,Minorista,1
+CUST114,Industrial Steelworks SA,Spain,Sevilla,Constructor,1
+CUST115,Suministros SL,Spain,Badajoz,Industrial,1
+CUST116,MetalWorks SAS,Spain,Oviedo,Minorista,1
+CUST117,Aluminios SA,France,Paris,OEM,1
+CUST118,Metalúrgica GmbH,Spain,Sevilla,Constructor,1
+CUST119,MetalWorks SL,Spain,Santander,Industrial,1
+CUST120,Ferros SA,Spain,Málaga,OEM,1
+CUST121,EuroPiezas GmbH,Portugal,Milan,Constructor,1
+CUST122,TecnoMecánica SA,Spain,Bilbao,OEM,1
+CUST123,Global Parts GmbH,Italy,Munich,Minorista,1
+CUST124,Acero y Más GmbH,Spain,Zaragoza,Minorista,1
+CUST125,Repuestos SRL,Portugal,Turin,Distribuidor,1
+CUST126,TecnoMecánica GmbH,Spain,Granada,Minorista,1
+CUST127,Soluciones Técnicas SL,Spain,Granada,Minorista,1
+CUST128,EuroPiezas SA,Spain,Salamanca,Industrial,1
+CUST129,Metalúrgica SAS,Italy,Milan,Distribuidor,1
+CUST130,Suministros SA,Spain,Valladolid,OEM,1
+CUST131,Acero y Más SL,Spain,Toledo,Industrial,1
+CUST132,Componentes SL,Spain,Vigo,OEM,1
+CUST133,Estructuras GmbH,Italy,Stuttgart,Minorista,1
+CUST134,MetalWorks SA,Spain,Málaga,Minorista,1
+CUST135,Estructuras GmbH,Spain,Cádiz,Distribuidor,1
+CUST136,Mecánica SRL,Spain,Valladolid,OEM,1
+CUST137,Ferros SRL,Portugal,Turin,Industrial,1
+CUST138,Distribuciones SL,Italy,Lyon,OEM,1
+CUST139,EuroPiezas SRL,Spain,Madrid,OEM,1
+CUST140,Metalúrgica SAS,Spain,Valencia,Minorista,1
+CUST141,Acero y Más GmbH,Spain,Valencia,Industrial,1
+CUST142,Industrial Steelworks SA,Spain,Barcelona,OEM,1
+CUST143,MetalWorks SRL,Spain,Badajoz,Minorista,1
+CUST144,Soluciones Técnicas SAS,Spain,Valencia,Industrial,1
+CUST145,Perfiles y Paneles SL,Spain,Oviedo,Minorista,1
+CUST146,Distribuciones SL,Spain,Oviedo,Minorista,1
+CUST147,Ferros SAS,Spain,Granada,OEM,1
+CUST148,Acero y Más GmbH,Spain,Vigo,Distribuidor,1
+CUST149,Industrial Steelworks SL,Spain,A Coruña,Industrial,1
+CUST150,Industrial Steelworks GmbH,Spain,Valladolid,Distribuidor,1
+CUST151,Tecnometal GmbH,Spain,Pamplona,OEM,1
+CUST152,EuroPiezas SA,Spain,Vigo,Distribuidor,1
+CUST153,Industrial Steelworks SL,Portugal,Milan,Distribuidor,1
+CUST154,TecnoMecánica SA,Spain,Madrid,Constructor,1
+CUST155,MetalWorks GmbH,France,Lisboa,Minorista,1
+CUST156,Suministros SL,Spain,A Coruña,OEM,1
+CUST157,MetalWorks SL,France,Paris,Industrial,1
+CUST158,MetalWorks SL,Portugal,Stuttgart,OEM,1
+CUST159,Perfilería SRL,Italy,Paris,Distribuidor,1
+CUST160,Distribuciones SAS,Spain,Málaga,Distribuidor,1
+CUST161,Construcciones SA,Spain,Toledo,Minorista,1
+CUST162,Global Parts SRL,Portugal,Lyon,Distribuidor,1
+CUST163,Distribuciones SA,Germany,Milan,Distribuidor,1
+CUST164,Acero y Más SRL,Spain,Logroño,Industrial,1
+CUST165,Perfilería SRL,Spain,Salamanca,Minorista,1
+CUST166,Estructuras SAS,Spain,Sevilla,Constructor,1
+CUST167,Repuestos SRL,Spain,Logroño,OEM,1
+CUST168,Industrial Steelworks SL,Germany,Milan,Constructor,1
+CUST169,Repuestos GmbH,Spain,Logroño,OEM,1
+CUST170,Perfiles y Paneles GmbH,France,Lyon,Industrial,1
+CUST171,Componentes GmbH,Portugal,Lyon,Distribuidor,1
+CUST172,Mecánica SRL,Spain,Vigo,Minorista,1
+CUST173,Distribuciones SA,Spain,Toledo,Constructor,1
+CUST174,Industrial Steelworks SRL,Spain,Santander,Industrial,1
+CUST175,Componentes SA,Spain,Murcia,Industrial,1
+CUST176,TecnoMecánica SL,Spain,Málaga,Minorista,1
+CUST177,Distribuciones GmbH,France,Lyon,Industrial,1
+CUST178,Construcciones SA,Spain,Toledo,OEM,1
+CUST179,Componentes GmbH,Portugal,Lyon,Industrial,1
+CUST180,Distribuciones SL,Germany,Munich,Minorista,1
+CUST181,Repuestos SAS,Spain,Sevilla,OEM,1
+CUST182,Global Parts SRL,Italy,Paris,Minorista,1
+CUST183,Global Parts SL,Portugal,Stuttgart,Constructor,1
+CUST184,EuroPiezas SRL,Spain,A Coruña,OEM,1
+CUST185,Suministros SL,Spain,Sevilla,Minorista,1
+CUST186,Repuestos SL,Spain,Valencia,Constructor,1
+CUST187,Metalúrgica SL,France,Turin,Constructor,1
+CUST188,Mecánica GmbH,Spain,Alicante,Industrial,1
+CUST189,MetalWorks SAS,France,Lisboa,Distribuidor,1
+CUST190,Estructuras SA,Spain,Valladolid,OEM,1
+CUST191,Componentes GmbH,Spain,Valencia,Industrial,1
+CUST192,EuroPiezas SAS,Spain,Madrid,Distribuidor,1
+CUST193,Construcciones SAS,France,Lisboa,Minorista,1
+CUST194,Acero y Más SL,France,Munich,Distribuidor,1
+CUST195,EuroPiezas SL,Spain,Toledo,Constructor,1
+CUST196,Perfiles y Paneles SA,Spain,Vigo,OEM,1
+CUST197,Estructuras SA,France,Porto,Constructor,1
+CUST198,Aluminios GmbH,Germany,Lisboa,Distribuidor,1
+CUST199,Perfiles y Paneles SAS,Spain,A Coruña,OEM,1
+CUST200,TecnoMecánica SA,Spain,Zaragoza,Constructor,1
