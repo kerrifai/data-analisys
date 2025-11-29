@@ -29,10 +29,8 @@ def root():
 #  HELPERS
 # =========================
 def _safe_list(series):
-    """
-    Convierte una serie en lista reemplazando NaN/Inf por None
-    para que JSON no falle.
-    """
+    """Convierte una serie en lista reemplazando NaN/Inf por None
+    para que JSON no falle."""
     out = []
     for v in series:
         if isinstance(v, float) and (math.isnan(v) or math.isinf(v)):
@@ -48,95 +46,110 @@ def _safe_list(series):
 
 @app.get("/api/monthly-growth")
 def api_monthly_growth():
-    """
+    """Ventas mensuales y crecimiento porcentual.
+
     Devuelve:
     {
-      "labels": ["2024-01", "2024-02", ...],
-      "sales": [32863.84, ...],
-      "growth_pct": [15.05, -24.83, ...]
+      "labels": ["2024-01", ...],
+      "sales": [...],
+      "growth_pct": [...],
+      "cumulative": [...]
     }
     """
     csv_path = EXPORT_DIR / "monthly_growth.csv"
     if not csv_path.exists():
-        return {"labels": [], "sales": [], "growth_pct": []}
+        return {"labels": [], "sales": [], "growth_pct": [], "cumulative": []}
 
     df = pd.read_csv(csv_path)
 
-    # Etiqueta tipo YYYY-MM
     labels = [f"{int(y)}-{int(m):02d}" for y, m in zip(df["year"], df["month"])]
+    cumulative = df["monthly_sales"].cumsum()
 
     return {
         "labels": labels,
         "sales": _safe_list(df["monthly_sales"]),
         "growth_pct": _safe_list(df["growth_pct"]),
+        "cumulative": _safe_list(cumulative),
     }
 
 
 @app.get("/api/category-sales")
 def api_category_sales():
-    """
-    Ventas por categoría de producto.
-    FRONT espera:
+    """Ventas por categoría de producto.
+
+    Devuelve:
     {
       "labels": [...],
-      "sales": [...]
+      "sales": [...],
+      "units": [...]
     }
     """
     csv_path = EXPORT_DIR / "product_category_sales.csv"
     if not csv_path.exists():
-        return {"labels": [], "sales": []}
+        return {"labels": [], "sales": [], "units": []}
 
     df = pd.read_csv(csv_path)
 
     return {
         "labels": df["category"].tolist(),
         "sales": _safe_list(df["total_sales"]),
+        "units": _safe_list(df["units"]),
     }
 
 
 @app.get("/api/segment-sales")
 def api_segment_sales():
-    """
-    Ventas por segmento de cliente.
-    FRONT espera:
+    """Ventas por segmento de cliente.
+
+    Devuelve:
     {
       "labels": [...],
       "revenue": [...],
-      "customers": [...]
+      "customers": [...],
+      "share_pct": [...]
     }
     """
     csv_path = EXPORT_DIR / "segment_sales.csv"
     if not csv_path.exists():
-        return {"labels": [], "revenue": [], "customers": []}
+        return {"labels": [], "revenue": [], "customers": [], "share_pct": []}
 
     df = pd.read_csv(csv_path)
+    total_revenue = df["revenue"].sum() or 1.0
+    share_pct = df["revenue"] / total_revenue * 100.0
 
     return {
         "labels": df["segment"].tolist(),
         "revenue": _safe_list(df["revenue"]),
         "customers": _safe_list(df["customers"]),
+        "share_pct": _safe_list(share_pct),
     }
 
 
 @app.get("/api/top-customers")
 def api_top_customers():
-    """
-    Top clientes por ventas.
-    FRONT espera:
+    """Top clientes por ventas y margen.
+
+    Devuelve:
     {
       "labels": [...],
-      "sales": [...]
+      "sales": [...],
+      "margin": [...],
+      "margin_pct": [...]
     }
     """
     csv_path = EXPORT_DIR / "top_customers.csv"
     if not csv_path.exists():
-        return {"labels": [], "sales": []}
+        return {"labels": [], "sales": [], "margin": [], "margin_pct": []}
 
     df = pd.read_csv(csv_path)
+
+    margin_pct = (df["total_margin"] / df["total_sales"]) * 100.0
 
     return {
         "labels": df["customer_name"].tolist(),
         "sales": _safe_list(df["total_sales"]),
+        "margin": _safe_list(df["total_margin"]),
+        "margin_pct": _safe_list(margin_pct),
     }
 
 
